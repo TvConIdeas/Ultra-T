@@ -1,0 +1,7 @@
+{
+    "silent_mode": false,
+    "include_unknown": false,
+    "scope": "auto",
+    "ignored_apps": [],
+    "export_dir": "backups"
+}

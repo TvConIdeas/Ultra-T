@@ -1,0 +1,30 @@
+[
+    {
+        "timestamp": "2026-12-06 15:02:36",
+        "action": "Escaneo",
+        "returncode": 0,
+        "details": "0 paquetes detectados.",
+        "items": []
+    },
+    {
+        "timestamp": "2026-12-06 15:02:33",
+        "action": "Escaneo",
+        "returncode": 0,
+        "details": "0 paquetes detectados.",
+        "items": []
+    },
+    {
+        "timestamp": "2026-12-06 15:02:29",
+        "action": "Escaneo",
+        "returncode": 0,
+        "details": "0 paquetes detectados.",
+        "items": []
+    },
+    {
+        "timestamp": "2026-12-06 15:02:23",
+        "action": "Escaneo",
+        "returncode": 0,
+        "details": "0 paquetes detectados.",
+        "items": []
+    }
+]
